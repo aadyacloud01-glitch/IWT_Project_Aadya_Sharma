@@ -6,8 +6,13 @@
 - Student Name: Aadya Sharma
 - Section: V A
 - Submission Date: November 2026
+- Live Website URL: https://aadyacloud01-glitch.github.io/IWT_Project_Aadya_Sharma/
 
 ## Project Title: King of Spices (Restaurant Website)
+
+### Live Deployment
+The project is hosted and accessible online via GitHub Pages:
+https://aadyacloud01-glitch.github.io/IWT_Project_Aadya_Sharma/
 
 ### Project Overview
 King of Spices is a responsive, multi-page front-end web application developed for the Internet and Web Technology (IWT) coursework. The project represents a modern restaurant website featuring an interactive menu, an about us section, and an online table reservation booking system.
